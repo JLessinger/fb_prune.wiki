@@ -5,6 +5,8 @@ Because documentation is very thin right now, that isn't realistic. My suggestio
 
 **How do I contribute code?**
 
+*Important!!:* rebase rather than merging; remember the golden rule of rebasing (see README).
+
 Once you've chosen something to work on, here's how you'll actually write code, generally speaking:
 
 1. pull to update your local master branch
@@ -16,6 +18,8 @@ Once you've chosen something to work on, here's how you'll actually write code, 
 4. push your feature branch
 
 That's it! I'll hopefully be able to merge your work into master.
+
+Note: There's nothing stopping you from pushing directly to master. If you do this, be very careful! There are no tests at the moment, so if you accidentally break something, it won't be obvious. Once there is a robust test suite, this will be mitigated somewhat, but master will still have to be repaired as quickly as possible.
 
 **What if Github rejects my push?**
 
