@@ -6,6 +6,7 @@ Because documentation is very thin right now, that isn't realistic. My suggestio
 **How do I contribute code?**
 
 *Important!!:* rebase rather than merging; remember the golden rule of rebasing (see README).
+Write tests!
 
 Once you've chosen something to work on, here's how you'll actually write code, generally speaking:
 
