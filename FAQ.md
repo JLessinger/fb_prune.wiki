@@ -1,4 +1,5 @@
 **Where do I start?**
+
 Ideally, you would find an issue (particularly one tagged high-priority) you'd like to work on, assign it to yourself, and simply try to fix it!
 
 Because documentation is very thin right now, that isn't realistic. My suggestion is to find an issue that looks important and/or interesting, and comment on it so we can discuss the context and how it might be solved.
