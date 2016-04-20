@@ -23,6 +23,7 @@ That's it! I'll hopefully be able to merge your work into master.
 Note: There's nothing stopping you from pushing directly to master. If you do this, be very careful! There are no tests at the moment, so if you accidentally break something, it won't be obvious. Once there is a robust test suite, this will be mitigated somewhat, but master will still have to be repaired as quickly as possible.
 
 **Do I have to use Python?**
+
 Nope! If you want to write modules in, e.g., Java, we'll figure out how to integrate your code in. 
 
 In fact, there is a very short list of guidelines:
