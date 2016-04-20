@@ -24,7 +24,7 @@ Note: There's nothing stopping you from pushing directly to master. If you do th
 
 **Do I have to use Python?**
 
-Nope! If you want to write modules in, e.g., Java, we'll figure out how to integrate your code in. 
+Nope! If you want to write modules in, e.g., Java, we'll figure out how to integrate your code. 
 
 In fact, there is a very short list of guidelines:
 * rebase; don't merge
